@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@aws-solutions-constructs/aws-s3-lambda": "^2.96.0"
+  }
+}

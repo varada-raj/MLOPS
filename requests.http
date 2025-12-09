@@ -1,0 +1,7 @@
+@url = https://mb9t2i0mb7.execute-api.us-east-1.amazonaws.com/prod/
+
+### Get all employees
+GET {{url}}/varada-employees
+
+### Create a new employee
+POST {{url}}/varada-employees
